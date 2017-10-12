@@ -1,7 +1,7 @@
 # RFID Reading Stuff
 
 # Python wrapped stuff
-I wrote but could not test the python access to the RFID reader.
+I wrote it and tested it as far as possible. I could not test the python access to the RFID reader.
 
 To test this:
 1. cd RFID/pythonWrappedCStuff/
